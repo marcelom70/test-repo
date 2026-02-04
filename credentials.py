@@ -1,5 +1,3 @@
 [default]
-
-8g1xLNF34eveDN8m+hCZB37xMfAr4gQnO1bXYSbc
-access_key_id = AKIA6PQGBNQEJTQ3OAM2
-secret_access_key = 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
+access_key_id = AKIA6PQGBNQECOBQEHUK
+secret_access_key = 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
